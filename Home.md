@@ -10,4 +10,4 @@ To do list
  - include auto record my games!!!
 
 
-loverkei & quebae
+Author : loverkei & quebae
